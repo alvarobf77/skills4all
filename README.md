@@ -35,3 +35,4 @@ claro.
 | Skill | Descripción | Documentación |
 |---|---|---|
 | [`lut-cinematico`](./lut-cinematico) | Genera LUTs 3D `.cube` con look pastel/cinematográfico limpio para video (YouTube, Premiere, DaVinci, FCPX, OBS). | [README](./lut-cinematico/README.md) |
+| [`sculta`](./sculta) | Modelado 3D headless para agentes: de texto a pieza verificada con preview PNG y export `.step`/`.3mf`/`.stl`/`.glb` (CLI + MCP, mm por defecto). | [README](./sculta/README.md) |
